@@ -1,0 +1,8 @@
+transformers
+datasets
+torch
+sentencepiece
+evaluate
+rouge_score
+pandas
+tqdm

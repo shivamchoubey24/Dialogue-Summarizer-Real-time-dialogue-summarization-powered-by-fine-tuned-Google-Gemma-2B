@@ -1,0 +1,39 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+*.egg-info/
+
+# Data & Models (large files)
+data/raw/
+data/tokenized/
+models/
+evaluation_results/
+logs/
+*.bin
+*.safetensors
+gemma2-2b-final-adapter/
+
+# Node
+node_modules/
+frontend/build/
+frontend/src/Level 1 DSA
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
